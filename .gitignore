@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Safety net: this project has no dependencies or build step.
+node_modules/
+.next/
+
+# Not part of the published site: personal scratch screenshot.
+opencode.jpeg
+
+# Raw chat screenshots with third-party numbers/handles or crude stickers.
+# Kept locally, never published. Publish only after redaction.
+raw-screenshots/
